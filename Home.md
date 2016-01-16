@@ -1,3 +1,5 @@
+First Brainstorm Whiteboard: http://imgur.com/a/HPUvQ
+
 ## Theme
 Robotics vs Mineralogy
 
