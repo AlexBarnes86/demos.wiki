@@ -1,0 +1,39 @@
+## Theme
+Robotics vs Mineralogy
+
+## Story
+1. Drills/Machines "attacking" rocks for minerals and gems
+2. Rocks and gems fall
+3. Drills/Machines fall into lava
+Outro: Names, thanks to Processing Austin
+
+## Procedural Textures:
+Metal
+Gems
+Moss
+Rust
+Rock
+
+## Procedural Geometry:
+Screws
+Gears
+Crystals
+Rocks
+
+## Effects
+Horizontal scanline noise
+
+## Music / Sound:
+Pick a scale and play sound effects that pitch match to those notes
+
+## Sounds
+Pebbles rushing through hands/funnel
+Rub finger along crystal glass
+Chimes
+Dropping large rocks
+Hammering on rocks
+Drills
+Boiling
+Steam - Kettle
+Rocks falling in water
+Wind
