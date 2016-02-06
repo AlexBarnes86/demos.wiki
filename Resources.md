@@ -3,7 +3,7 @@ http://assets.surattack.com/files/processing_cheat_sheet_english.pdf
 
 ## Texture Generation
 Paper on realistic rust:
-http://people.cs.clemson.edu/~jtessen/papers_files/TheRusterizer.pdf
+[Processing Cheat Sheet](http://people.cs.clemson.edu/~jtessen/papers_files/TheRusterizer.pdf)
 
 'Patinas' are the addition
 or removal of material on a surface due to a chemical reaction.
