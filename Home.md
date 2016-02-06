@@ -7,7 +7,9 @@ Robotics vs Mineralogy
 1. Drills/Machines "attacking" rocks for minerals and gems
 2. Rocks and gems fall
 3. Drills/Machines fall into lava
-Outro: Names, thanks to Processing Austin
+4. Outro: Names, thanks to Processing Austin
+
+Directing scenes and appearances of meshes and effects will require a rudimentary scheduler
 
 ## Procedural Textures:
 * Metal
