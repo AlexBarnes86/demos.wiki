@@ -22,8 +22,13 @@ Gears
 Crystals
 Rocks
 
-## Effects
+## Post Processing Effects
 Horizontal scanline noise
+
+## Particle Effects
+* A drill generates sparks and smoke when drilling into rock. 
+* Dust particles. 
+
 
 ## Music / Sound:
 Pick a scale and play sound effects that pitch match to those notes
