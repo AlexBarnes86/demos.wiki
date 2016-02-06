@@ -10,17 +10,17 @@ Robotics vs Mineralogy
 Outro: Names, thanks to Processing Austin
 
 ## Procedural Textures:
-Metal
-Gems
-Moss
-Rust
-Rock
+* Metal
+* Gems
+* Moss
+* Rust
+* Rock
 
 ## Procedural Geometry:
-Screws
-Gears
-Crystals
-Rocks
+* Screws
+* Gears
+* Crystals
+* Rocks
 
 ## Post Processing Effects
 Horizontal scanline noise
