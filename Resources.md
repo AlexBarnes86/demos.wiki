@@ -1,4 +1,8 @@
-A paper on realistic rust:
+## Processing
+http://assets.surattack.com/files/processing_cheat_sheet_english.pdf
+
+## Texture Generation
+Paper on realistic rust:
 http://people.cs.clemson.edu/~jtessen/papers_files/TheRusterizer.pdf
 
 'Patinas' are the addition
