@@ -29,13 +29,13 @@ Horizontal scanline noise
 Pick a scale and play sound effects that pitch match to those notes
 
 ## Sounds
-Pebbles rushing through hands/funnel
-Rub finger along crystal glass
-Chimes
-Dropping large rocks
-Hammering on rocks
-Drills
-Boiling
-Steam - Kettle
-Rocks falling in water
-Wind
+* Pebbles rushing through hands/funnel
+* Rub finger along crystal glass
+* Chimes
+* Dropping large rocks
+* Hammering on rocks
+* Drills
+* Boiling
+* Steam - Kettle
+* Rocks falling in water
+* Wind
