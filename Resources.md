@@ -15,3 +15,7 @@ sRGB values to linear. If a texture image already happened to be linear, this va
 to 1 instead.
 
 Rust Distribution Map vs Rust Probability Map - can be painted by artist or inferred from ambient occlusion
+
+
+## Rock Generation
+[Paper on generating aperiodic rock formations](http://arches.liris.cnrs.fr/publications/articles/PG2009_ProceduralGenerationOfRockPilesUsingAperiodicTiling.pdf)
