@@ -33,6 +33,7 @@ Horizontal scanline noise
 
 
 ## Music / Sound:
+Intro to sound synthesis: http://synthesizeracademy.com/
 Pick a scale and play sound effects that pitch match to those notes
 
 ## Sounds
