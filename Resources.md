@@ -1,6 +1,11 @@
 ## Processing
 [Processing Cheat Sheet](http://assets.surattack.com/files/processing_cheat_sheet_english.pdf)
 
+## Procedural Content Generation
+http://entropicmirror.com/2014/11/08/notes-on-procedural-content-generation/
+
+http://pcgbook.com/about-the-book/
+
 ## Texture Generation
 [Paper on realistic rust](http://people.cs.clemson.edu/~jtessen/papers_files/TheRusterizer.pdf)
 
